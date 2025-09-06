@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TecnoRojo - Tienda de Celulares</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="bg-geom"></div>
+    <!-- Partículas flotantes -->
+    <div class="floating-particles">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="categories-dropdown" id="categoriesDropdown">
+                    <div class="dropdown-toggle" id="dropdownToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="dropdown-menu" id="dropdownMenu">
+                        <div class="dropdown-category" data-category="apple">
+                            <img src="Imagenes/Logos/Logo apple.png" alt="Apple" class="dropdown-category-logo">
+                            <span>Apple</span>
+                        </div>
+                        <div class="dropdown-category" data-category="samsung">
+                            <img src="Imagenes/Logos/Logo Samsung.png" alt="Samsung" class="dropdown-category-logo">
+                            <span>Samsung</span>
+                        </div>
+                        <div class="dropdown-category" data-category="motorola">
+                            <img src="Imagenes/Logos/Logo motorola.png" alt="Motorola" class="dropdown-category-logo">
+                            <span>Motorola</span>
+                        </div>
+                        <div class="dropdown-category" data-category="servicio">
+                            <img src="Imagenes/Logos/ServicioTecnico.svg" alt="Servicio Técnico" class="dropdown-category-logo">
+                            <span>Servicio Técnico</span>
+                        </div>
+                        <div class="dropdown-category" data-category="accesorios">
+                            <img src="Imagenes/Logos/Accesorios2.svg" alt="Accesorios" class="dropdown-category-logo">
+                            <span>Accesorios</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="logo">
+                    <img src="Imagenes/Logos/Logo tecnorojo.png" alt="TecnoRojo" class="logo-img">
+                </div>
+
+                <div class="nav-actions">
+                    <div class="search-icon" id="searchToggle">
+                        <!-- Lupa SVG minimalista -->
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><line x1="18" y1="18" x2="21" y2="21"/></svg>
+                    </div>
+                    <div class="user-icon">
+                        <!-- Usuario SVG minimalista -->
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 8-4 8-4s8 0 8 4"/></svg>
+                    </div>
+                    <div class="cart-icon" id="cartToggle">
+                        <!-- Carrito SVG minimalista -->
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                        <span class="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="search-bar" id="searchBar">
+                <input type="text" placeholder="¿Qué celular estás buscando?" class="search-input">
+            </div>
+        </div>
+    </header>
+
+
+    <!-- Marcas Destacadas (fuera del hero) -->
+<section class="brands-bar">
+    <div class="container brands-container">
+        <img src="Imagenes/Logos/Marcas.png" alt="Marcas: Apple, Xiaomi, Samsung, Motorola" class="brands-img">
+    </div>
+</section>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1><span class="hero-title-black">iPhone 15 Pro</span> <span class="hero-title-red">Max</span></h1>
+                        <!-- <button class="hero-btn">Ver Ofertas</button> -->
+                    </div>
+                    <div class="hero-image">
+                        <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 15 Pro Max" class="hero-product-img" style="max-height: 340px; max-width: 100%; object-fit: contain; filter: drop-shadow(0 8px 32px rgba(0,0,0,0.18));">
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1><span class="hero-title-black">Samsung Galaxy</span> <span class="hero-title-red">S24</span></h1>
+                        <!-- <button class="hero-btn">Descubrir</button> -->
+                    </div>
+                    <div class="hero-image">
+                        <img src="Imagenes/Ultimos modelos/Smsung.jpg" alt="Samsung Galaxy S24" class="hero-product-img" style="max-height: 340px; max-width: 100%; object-fit: contain; filter: drop-shadow(0 8px 32px rgba(0,0,0,0.18));">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+        </div>
+    </section>
+
+    <!-- Productos Destacados -->
+    <section class="featured-products">
+        <div class="container">
+            <!-- Sección de productos eliminada -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="Imagenes/Logos/Logo tecnorojo.png" alt="TecnoRojo" class="logo-img" style="height:48px; margin-bottom:0.7rem;">
+                    <p><span style="color:#222">En tecnología,</span> <span style="color:var(--primary-color)">nosotros.</span></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Categorías</h4>
+                    <ul>
+                        <li><a href="#" data-category="apple" class="footer-category-link">Apple</a></li>
+                        <li><a href="#" data-category="samsung" class="footer-category-link">Samsung</a></li>
+                        <li><a href="#" data-category="motorola" class="footer-category-link">Motorola</a></li>
+                        <li><a href="#" data-category="servicio" class="footer-category-link">Servicio Técnico</a></li>
+                        <li><a href="#" data-category="accesorios" class="footer-category-link">Accesorios</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Atención al Cliente</h4>
+                    <ul>
+                        <li><a href="#">Contacto</a></li>
+                        <li><a href="#">Envíos</a></li>
+                        <li><a href="#">Devoluciones</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                <h4>Nuestras redes</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com/tecnorojo" target="_blank" rel="noopener" title="Instagram TecnoRojo">
+                            <img src="Imagenes/Logos/logo instagram.png" alt="Instagram" class="social-icon">
+                        </a>
+                        <a href="https://wa.me/541134724956" target="_blank" rel="noopener" title="WhatsApp TecnoRojo">
+                            <img src="Imagenes/Logos/logo wts.png" alt="Whatsapp" class="social-icon">
+                        </a>
+                    </div>
+                </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TecnoRojo. Todos los derechos reservados.</p>
+        </div>
+    </div>
+</footer>
+    <!-- Modal del Carrito -->
+    <div class="modal" id="cartModal">
+        <div class="modal-content cart-modal-content">
+            <span class="close" id="closeCart">&times;</span>
+            <div class="modal-body">
+                <h2>🛒 Tu Carrito</h2>
+                <div id="cartItems" class="cart-items">
+                    <!-- Los items del carrito se cargarán aquí -->
+                </div>
+                <div class="cart-summary">
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <span id="cartTotal">$0</span>
+                    </div>
+                    <div class="cart-actions">
+                        <button class="btn-black" onclick="clearCart()">Vaciar Carrito</button>
+                        <button class="hero-btn" onclick="checkout()">Finalizar Compra</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Producto -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="modal-body" id="modalBody">
+                <!-- Contenido del producto se carga aquí -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de productos Apple (solo mobile) -->
+    <div class="apple-modal-overlay" id="appleModalOverlay" style="display:none;">
+        <div class="apple-modal">
+            <div class="apple-modal-header">
+                <button class="apple-modal-back" id="appleModalBack" aria-label="Volver">
+                    &#8592;
+                </button>
+                <span class="apple-modal-title">Productos Apple</span>
+            </div>
+            <!-- Apple Info Box Mobile -->
+            <div class="apple-info-box-mobile">
+                <div class="info-box-content-mobile">
+                    <div class="info-section-mobile">
+                        <div class="info-icon-mobile">🛡️</div>
+                        <div class="info-text-mobile">
+                            <ul>
+                                <li>Nuevos en caja sellada</li>
+                                <li>Libres de fábrica</li>
+                                <li>Garantía oficial de un año</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="info-section-mobile">
+                        <div class="info-icon-mobile">⚡</div>
+                        <div class="info-text-mobile">
+                            <h4>Cargadores (No incluidos)</h4>
+                            <p>Por políticas oficiales de Apple, ningún iPhone incluye cargador en la caja. Se venden por separado:</p>
+                            <ul>
+                                <li>Cargador certificado 20W </li>
+                                <li>Cargador original Apple 20W </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="info-section-mobile">
+                        <div class="info-icon-mobile">🎁</div>
+                        <div class="info-text-mobile">
+                            <h4>Accesorios de Regalo</h4>
+                            <ul>
+                                <li>Funda transparente (Clear Case)</li>
+                                <li>Protector hidrogel instalado</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="apple-modal-grid" id="appleModalGrid">
+                <!-- Productos Apple (mismos que appleProductsGrid, pero en 2 columnas) -->
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 13" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 13</div>
+                    <div class="apple-product-specs">128GB</div>
+                    <div class="apple-product-price">$699 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 14" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 14</div>
+                    <div class="apple-product-specs">128GB</div>
+                    <div class="apple-product-price">$799 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 15" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 15</div>
+                    <div class="apple-product-specs">128GB</div>
+                    <div class="apple-product-price">$899 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 15" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 15</div>
+                    <div class="apple-product-specs">256GB</div>
+                    <div class="apple-product-price">$999 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 16" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 16</div>
+                    <div class="apple-product-specs">128GB</div>
+                    <div class="apple-product-price">$1099 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 16" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 16</div>
+                    <div class="apple-product-specs">256GB</div>
+                    <div class="apple-product-price">$1199 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 16 Plus" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 16 Plus</div>
+                    <div class="apple-product-specs">128GB</div>
+                    <div class="apple-product-price">$1249 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 16 Plus" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 16 Plus</div>
+                    <div class="apple-product-specs">256GB</div>
+                    <div class="apple-product-price">$1349 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 16 Pro" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 16 Pro</div>
+                    <div class="apple-product-specs">128GB</div>
+                    <div class="apple-product-price">$1399 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 16 Pro" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 16 Pro</div>
+                    <div class="apple-product-specs">256GB</div>
+                    <div class="apple-product-price">$1499 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 16 Pro Max" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 16 Pro Max</div>
+                    <div class="apple-product-specs">256GB</div>
+                    <div class="apple-product-price">$1599 USD</div>
+                </div>
+                <div class="apple-modal-card">
+                    <img src="Imagenes/Ultimos modelos/Iphone.jpg" alt="iPhone 16 Pro Max" class="apple-product-img">
+                    <div class="apple-product-title">iPhone 16 Pro Max</div>
+                    <div class="apple-product-specs">512GB</div>
+                    <div class="apple-product-price">$1799 USD</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de productos Samsung (solo mobile) -->
+    <div class="samsung-modal-overlay" id="samsungModalOverlay" style="display:none;">
+        <div class="apple-modal">
+            <div class="apple-modal-header">
+                <button class="apple-modal-back" id="samsungModalBack" aria-label="Volver">&#8592;</button>
+                <span class="apple-modal-title">Productos Samsung</span>
+            </div>
+            <div class="apple-modal-grid" id="samsungModalGrid">
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 1" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 1</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$699 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 2" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 2</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$799 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 3" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 3</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$899 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 4" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 4</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$999 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 5" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 5</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$1099 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 6" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 6</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$1199 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 7" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 7</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$1249 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 8" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 8</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$1349 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 9" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 9</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$1399 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Samsung.jpg" alt="Samsung 10" class="apple-product-img"><div class="apple-product-title">Samsung Galaxy 10</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$1499 USD</div></div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal de productos Motorola (solo mobile) -->
+    <div class="motorola-modal-overlay" id="motorolaModalOverlay" style="display:none;">
+        <div class="apple-modal">
+            <div class="apple-modal-header">
+                <button class="apple-modal-back" id="motorolaModalBack" aria-label="Volver">&#8592;</button>
+                <span class="apple-modal-title">Productos Motorola</span>
+            </div>
+            <div class="apple-modal-grid" id="motorolaModalGrid">
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 1" class="apple-product-img"><div class="apple-product-title">Motorola Moto 1</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$499 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 2" class="apple-product-img"><div class="apple-product-title">Motorola Moto 2</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$599 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 3" class="apple-product-img"><div class="apple-product-title">Motorola Moto 3</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$699 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 4" class="apple-product-img"><div class="apple-product-title">Motorola Moto 4</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$799 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 5" class="apple-product-img"><div class="apple-product-title">Motorola Moto 5</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$899 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 6" class="apple-product-img"><div class="apple-product-title">Motorola Moto 6</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$999 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 7" class="apple-product-img"><div class="apple-product-title">Motorola Moto 7</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$1049 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 8" class="apple-product-img"><div class="apple-product-title">Motorola Moto 8</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$1149 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 9" class="apple-product-img"><div class="apple-product-title">Motorola Moto 9</div><div class="apple-product-specs">128GB</div><div class="apple-product-price">$1199 USD</div></div>
+                <div class="apple-modal-card"><img src="Imagenes/Ultimos modelos/Motorola.jpg" alt="Motorola 10" class="apple-product-img"><div class="apple-product-title">Motorola Moto 10</div><div class="apple-product-specs">256GB</div><div class="apple-product-price">$1299 USD</div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Categoría a Pantalla Completa -->
+    <div class="category-full-modal" id="categoryFullModal" style="display:none;">
+        <div class="category-full-modal-content" id="categoryFullModalContent">
+            <!-- Aquí se llenará dinámicamente la info y productos de la marca -->
+        </div>
+        <button class="category-full-modal-close" id="categoryFullModalClose" aria-label="Cerrar">&times;</button>
+    </div>
+    <script src="script.js"></script>
+    <script>
+document.querySelectorAll('.footer-category-link').forEach(link => {
+  link.addEventListener('click', function(e) {
+    e.preventDefault();
+    if (typeof showCategoryFullModal === 'function') {
+      showCategoryFullModal(this.dataset.category);
+    }
+    // No hacer scroll ni cambiar la posición de la página
+  });
+});
+</script>
+</body>
+</html>
